@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="2400" height="1260">
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0a0f1e"/><stop offset="1" stop-color="#161d33"/></linearGradient>
+<pattern id="grid" width="30" height="30" patternUnits="userSpaceOnUse"><path d="M30 0H0V30" fill="none" stroke="#ffffff" stroke-opacity="0.035"/></pattern>
+<radialGradient id="glowRed"><stop offset="0" stop-color="#ff6b6b" stop-opacity="0.28"/><stop offset="1" stop-color="#ff6b6b" stop-opacity="0"/></radialGradient>
+<radialGradient id="glowViolet"><stop offset="0" stop-color="#b99bff" stop-opacity="0.22"/><stop offset="1" stop-color="#b99bff" stop-opacity="0"/></radialGradient>
+</defs>
+<rect width="1200" height="630" fill="url(#bg)"/><rect width="1200" height="630" fill="url(#grid)"/>
+<circle cx="711" cy="315" r="95" fill="url(#glowRed)"/>
+<circle cx="1005" cy="430" r="90" fill="url(#glowViolet)"/>
+<path d="M330 190 C 540 190, 560 270, 700 270" fill="none" stroke="#9fd8ff" stroke-opacity="0.7" stroke-width="3.5" stroke-linecap="round"/>
+<path d="M722 270 C 840 270, 870 212, 962 210" fill="none" stroke="#9fd8ff" stroke-opacity="0.7" stroke-width="3.5" stroke-linecap="round"/>
+<path d="M330 315 L 662 315" fill="none" stroke="#ff8a8a" stroke-opacity="0.7" stroke-width="3.5" stroke-linecap="round"/>
+<path d="M330 440 C 540 440, 560 360, 700 360" fill="none" stroke="#b99bff" stroke-opacity="0.7" stroke-width="3.5" stroke-linecap="round"/>
+<path d="M722 360 C 840 360, 870 428, 962 430" fill="none" stroke="#b99bff" stroke-opacity="0.7" stroke-width="3.5" stroke-linecap="round"/>
+<rect x="700" y="150" width="22" height="106" rx="7" fill="#161d31" stroke="#4aa3ff" stroke-width="3"/>
+<rect x="700" y="284" width="22" height="62" rx="7" fill="#161d31" stroke="#4aa3ff" stroke-width="3"/>
+<rect x="700" y="374" width="22" height="106" rx="7" fill="#161d31" stroke="#4aa3ff" stroke-width="3"/>
+<path d="M670 305 L 688 325 M688 305 L 670 325" stroke="#ff8a8a" stroke-width="3.5" stroke-linecap="round"/>
+<text x="711" y="522" text-anchor="middle" fill="#9fd8ff" font-family="JetBrains Mono, DejaVu Sans Mono, monospace" font-size="20">deny list</text>
+<rect x="110" y="168" width="220" height="44" rx="10" fill="#161d31" stroke="#9fd8ff" stroke-width="2.5"/>
+<text x="220" y="197" text-anchor="middle" fill="#cfeaff" font-family="JetBrains Mono, DejaVu Sans Mono, monospace" font-size="19">git status</text>
+<rect x="110" y="293" width="220" height="44" rx="10" fill="#161d31" stroke="#ff8a8a" stroke-width="2.5"/>
+<text x="220" y="322" text-anchor="middle" fill="#ffd0d0" font-family="JetBrains Mono, DejaVu Sans Mono, monospace" font-size="19">rm notes.txt</text>
+<rect x="110" y="418" width="220" height="44" rx="10" fill="#161d31" stroke="#b99bff" stroke-width="2.5"/>
+<text x="220" y="447" text-anchor="middle" fill="#e2d6ff" font-family="JetBrains Mono, DejaVu Sans Mono, monospace" font-size="19">bash -c "<tspan fill="#ff8a8a">rm</tspan>"</text>
+<circle cx="982" cy="210" r="18" fill="#161d31" stroke="#9fd8ff" stroke-width="2.5"/>
+<path d="M973 210 L 980 217 L 992 203" fill="none" stroke="#9fd8ff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M982 400 H 1014 L 1030 416 V 462 H 982 Z" fill="none" stroke="#ff8a8a" stroke-opacity="0.85" stroke-width="2.5" stroke-dasharray="6 6" stroke-linejoin="round"/>
+<path d="M1014 400 V 416 H 1030" fill="none" stroke="#ff8a8a" stroke-opacity="0.85" stroke-width="2.5" stroke-dasharray="4 5" stroke-linejoin="round"/>
+<text x="1006" y="494" text-anchor="middle" fill="#ff8a8a" fill-opacity="0.8" font-family="JetBrains Mono, DejaVu Sans Mono, monospace" font-size="16">notes.txt</text>
+</svg>

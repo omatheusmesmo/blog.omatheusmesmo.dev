@@ -65,6 +65,14 @@ O projeto não compila depois disso, porque `ObjectMapperCustomizer` agora se ch
 
 O log do OpenRewrite mostra o motivo: a receita genérica de Jackson remove flags que viraram redundantes, e no Jackson 3 puro `FAIL_ON_EMPTY_BEANS` já vem desligada. Só que o Quarkus 4 [a mantém ligada](https://github.com/quarkusio/quarkus/blob/4.0.1/extensions/jackson/runtime/src/main/java/io/quarkus/jackson/runtime/JacksonBuildTimeConfig.java), para preservar o comportamento antigo. Depois de renomear a interface e compilar, um endpoint que devolvia um objeto sem propriedades passou de `200 {}` para `500`.
 
+O mesmo acontece com durações. Em um segundo teste, com `mapper.disable(SerializationFeature.WRITE_DURATIONS_AS_TIMESTAMPS)` no mesmo customizer, o `quarkus update` apagou as duas linhas. O Quarkus 4 também [mantém essa flag ligada](https://github.com/quarkusio/quarkus/wiki/Migration-Guide-4.0#default-behavior-changes), então um `Duration` de 90 segundos, que no 3.40.2 saía como `"PT1M30S"`, passou a sair como `90.000000000`. Se a sua aplicação desligava essa flag, recoloque a linha no builder (no Jackson 3 ela fica em `DateTimeFeature`):
+
+```java
+import tools.jackson.databind.cfg.DateTimeFeature;
+
+builder.disable(DateTimeFeature.WRITE_DURATIONS_AS_TIMESTAMPS);
+```
+
 Vi isso com `quarkus-update-recipes` 1.16.1 e `rewrite-jackson` 1.28.4. Antes de aceitar o diff, procure por linhas removidas em qualquer customizer:
 
 ```bash

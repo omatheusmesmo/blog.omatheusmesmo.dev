@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 434" width="880" height="434">
+  <rect width="880" height="434" rx="12" fill="#0d1117"/>
+  <rect x="16" y="16" width="848" height="402" rx="12" fill="#161b22" stroke="#30363d" stroke-width="1.5"/>
+  <text x="44" y="50" fill="#58a6ff" font-family='-apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, sans-serif' font-size="11.5" font-weight="700" letter-spacing="1">JAFAR MCP · jfr_diagnose(sessionId=&quot;toolbox&quot;, depth=&quot;full&quot;)</text>
+  <text x="44" y="78" fill="#f0f6fc" font-family='-apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, sans-serif' font-size="21" font-weight="700">Structured triage of 84,053 JFR events in seconds</text>
+  <text x="44" y="102" fill="#8b949e" font-family='-apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, sans-serif' font-size="13.5">File artifacts/toolbox.jfr (4.6 MB, 103 event types) summarized without blowing up the model context</text>
+
+  <rect x="44" y="122" width="174" height="68" rx="8" fill="#0d1117" stroke="#30363d"/>
+  <text x="58" y="144" fill="#8b949e" font-family='-apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, sans-serif' font-size="12">Events analyzed</text>
+  <text x="58" y="174" fill="#f0f6fc" font-family='"JetBrains Mono", "Fira Code", ui-monospace, SFMono-Regular, Menlo, monospace' font-size="20" font-weight="700">84,053</text>
+
+  <rect x="230" y="122" width="246" height="68" rx="8" fill="#0d1117" stroke="#30363d"/>
+  <text x="244" y="144" fill="#8b949e" font-family='-apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, sans-serif' font-size="12">CPU hotspot (54.2%)</text>
+  <text x="244" y="173" fill="#ff7b72" font-family='"JetBrains Mono", "Fira Code", ui-monospace, SFMono-Regular, Menlo, monospace' font-size="15.5" font-weight="700">ByteArrayAccess.i2bBig</text>
+
+  <rect x="488" y="122" width="168" height="68" rx="8" fill="#0d1117" stroke="#30363d"/>
+  <text x="502" y="144" fill="#8b949e" font-family='-apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, sans-serif' font-size="12">GC pauses (168x)</text>
+  <text x="502" y="174" fill="#f0f6fc" font-family='"JetBrains Mono", "Fira Code", ui-monospace, SFMono-Regular, Menlo, monospace' font-size="19" font-weight="700">169.57 ms</text>
+
+  <rect x="668" y="122" width="168" height="68" rx="8" fill="#0d1117" stroke="#30363d"/>
+  <text x="682" y="144" fill="#8b949e" font-family='-apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, sans-serif' font-size="12">RUNNABLE threads</text>
+  <text x="682" y="174" fill="#3fb950" font-family='"JetBrains Mono", "Fira Code", ui-monospace, SFMono-Regular, Menlo, monospace' font-size="20" font-weight="700">100.0%</text>
+
+  <rect x="44" y="206" width="792" height="72" rx="8" fill="#0d1117" stroke="#30363d"/>
+  <rect x="44" y="206" width="5" height="72" rx="2" fill="#d29922"/>
+  <rect x="62" y="220" width="72" height="20" rx="4" fill="#3a2c0e"/>
+  <text x="98" y="234" text-anchor="middle" fill="#e3b341" font-family='-apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, sans-serif' font-size="11" font-weight="700">WARNING</text>
+  <text x="144" y="235" fill="#f0f6fc" font-family='-apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, sans-serif' font-size="14.5" font-weight="700">High exception rate: 1,002 exceptions</text>
+  <text x="62" y="261" fill="#c9d1d9" font-family='-apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, sans-serif' font-size="13">Exception construction fills in stack traces on hot paths. Recommendation: identify dominant type and throw site.</text>
+
+  <rect x="44" y="290" width="792" height="72" rx="8" fill="#0d1117" stroke="#30363d"/>
+  <rect x="44" y="290" width="5" height="72" rx="2" fill="#58a6ff"/>
+  <rect x="62" y="304" width="78" height="20" rx="4" fill="#13233a"/>
+  <text x="101" y="318" text-anchor="middle" fill="#79c0ff" font-family='-apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, sans-serif' font-size="11" font-weight="700">HEADLINE</text>
+  <text x="150" y="319" fill="#f0f6fc" font-family='-apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, sans-serif' font-size="14.5" font-weight="700">Allocation profiling available (jdk.ObjectAllocationSample)</text>
+  <text x="62" y="345" fill="#c9d1d9" font-family='-apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, sans-serif' font-size="13">Custom AllocationBurst (3,198x) and LockContention (3,198x) events are also readable as plain text.</text>
+
+  <line x1="44" y1="380" x2="836" y2="380" stroke="#21262d" stroke-width="1"/>
+  <text x="44" y="402" fill="#8b949e" font-family='-apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, sans-serif' font-size="12">Tool: jafar-mcp@btraceio (USE + TSA + highlights)</text>
+  <text x="836" y="402" text-anchor="end" fill="#8b949e" font-family='-apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, sans-serif' font-size="12">Supports JFR, HPROF, pprof, and OTLP traces</text>
+</svg>

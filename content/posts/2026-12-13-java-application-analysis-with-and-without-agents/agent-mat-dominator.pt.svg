@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 414" width="880" height="414">
+  <rect width="880" height="414" rx="12" fill="#0d1117"/>
+  <rect x="16" y="16" width="848" height="382" rx="12" fill="#161b22" stroke="#30363d" stroke-width="1.5"/>
+  <text x="44" y="50" fill="#58a6ff" font-family='-apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, sans-serif' font-size="11.5" font-weight="700" letter-spacing="1">HEAP DUMP MCP (ECLIPSE MAT) · leak.hprof (31 MB)</text>
+  <text x="44" y="78" fill="#f0f6fc" font-family='-apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, sans-serif' font-size="21" font-weight="700">Quando a heurística automática não acusa, a Dominator Tree resolve</text>
+  <text x="44" y="102" fill="#8b949e" font-family='-apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, sans-serif' font-size="13.5">open_heap_dump: 16,77 MB usados · 190.113 objetos · 7.963 classes · 3.130 GC roots</text>
+
+  <rect x="44" y="122" width="288" height="222" rx="10" fill="#0d1117" stroke="#d29922"/>
+  <text x="62" y="148" fill="#e3b341" font-family='-apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, sans-serif' font-size="11.5" font-weight="700" letter-spacing="0.5">PASSO 1 · get_leak_suspects</text>
+  <rect x="62" y="164" width="252" height="44" rx="6" fill="#161b22"/>
+  <text x="76" y="191" fill="#e6edf3" font-family='"JetBrains Mono", "Fira Code", ui-monospace, SFMono-Regular, Menlo, monospace' font-size="13">"No leak suspects found."</text>
+  <text x="62" y="236" fill="#8b949e" font-family='-apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, sans-serif' font-size="13">Com apenas 8 MB retidos e bastante</text>
+  <text x="62" y="256" fill="#8b949e" font-family='-apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, sans-serif' font-size="13">margem de heap livre, a heurística de</text>
+  <text x="62" y="276" fill="#8b949e" font-family='-apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, sans-serif' font-size="13">OOM não disparou nenhum alerta.</text>
+
+  <rect x="348" y="122" width="488" height="222" rx="10" fill="#0d1117" stroke="#3fb950"/>
+  <text x="366" y="148" fill="#3fb950" font-family='-apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, sans-serif' font-size="11.5" font-weight="700" letter-spacing="0.5">PASSO 2 · get_dominator_tree (Top 4)</text>
+  <text x="376" y="180" fill="#8b949e" font-family='-apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, sans-serif' font-size="12" font-weight="600">#</text>
+  <text x="404" y="180" fill="#8b949e" font-family='-apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, sans-serif' font-size="12" font-weight="600">Classe retentora</text>
+  <text x="664" y="180" text-anchor="end" fill="#8b949e" font-family='-apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, sans-serif' font-size="12" font-weight="600">Shallow</text>
+  <text x="748" y="180" text-anchor="end" fill="#8b949e" font-family='-apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, sans-serif' font-size="12" font-weight="600">Retained</text>
+  <text x="808" y="180" text-anchor="end" fill="#8b949e" font-family='-apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, sans-serif' font-size="12" font-weight="600">%</text>
+  <line x1="366" y1="190" x2="820" y2="190" stroke="#30363d" stroke-width="1"/>
+  <rect x="366" y="199" width="454" height="28" rx="4" fill="#132a1c"/>
+  <text x="376" y="216" fill="#e6edf3" font-family='"JetBrains Mono", "Fira Code", ui-monospace, SFMono-Regular, Menlo, monospace' font-size="12.5">1</text>
+  <text x="404" y="216" fill="#3fb950" font-family='"JetBrains Mono", "Fira Code", ui-monospace, SFMono-Regular, Menlo, monospace' font-size="12.5" font-weight="700">AuditCacheService</text>
+  <text x="664" y="216" text-anchor="end" fill="#c9d1d9" font-family='"JetBrains Mono", "Fira Code", ui-monospace, SFMono-Regular, Menlo, monospace' font-size="12.5">16 B</text>
+  <text x="748" y="216" text-anchor="end" fill="#e6edf3" font-family='"JetBrains Mono", "Fira Code", ui-monospace, SFMono-Regular, Menlo, monospace' font-size="12.5" font-weight="700">8,00 MB</text>
+  <text x="808" y="216" text-anchor="end" fill="#3fb950" font-family='"JetBrains Mono", "Fira Code", ui-monospace, SFMono-Regular, Menlo, monospace' font-size="12.5" font-weight="700">47,7%</text><line x1="366" y1="227" x2="820" y2="227" stroke="#21262d" stroke-width="1"/>
+  <text x="376" y="250" fill="#e6edf3" font-family='"JetBrains Mono", "Fira Code", ui-monospace, SFMono-Regular, Menlo, monospace' font-size="12.5">2</text>
+  <text x="404" y="250" fill="#e6edf3" font-family='"JetBrains Mono", "Fira Code", ui-monospace, SFMono-Regular, Menlo, monospace' font-size="12.5" font-weight="400">RunnerClassLoader</text>
+  <text x="664" y="250" text-anchor="end" fill="#c9d1d9" font-family='"JetBrains Mono", "Fira Code", ui-monospace, SFMono-Regular, Menlo, monospace' font-size="12.5">120 B</text>
+  <text x="748" y="250" text-anchor="end" fill="#e6edf3" font-family='"JetBrains Mono", "Fira Code", ui-monospace, SFMono-Regular, Menlo, monospace' font-size="12.5" font-weight="400">1,47 MB</text>
+  <text x="808" y="250" text-anchor="end" fill="#e6edf3" font-family='"JetBrains Mono", "Fira Code", ui-monospace, SFMono-Regular, Menlo, monospace' font-size="12.5" font-weight="400">8,7%</text><line x1="366" y1="261" x2="820" y2="261" stroke="#21262d" stroke-width="1"/>
+  <text x="376" y="284" fill="#e6edf3" font-family='"JetBrains Mono", "Fira Code", ui-monospace, SFMono-Regular, Menlo, monospace' font-size="12.5">3</text>
+  <text x="404" y="284" fill="#e6edf3" font-family='"JetBrains Mono", "Fira Code", ui-monospace, SFMono-Regular, Menlo, monospace' font-size="12.5" font-weight="400">AdaptivePoolingAllocator</text>
+  <text x="664" y="284" text-anchor="end" fill="#c9d1d9" font-family='"JetBrains Mono", "Fira Code", ui-monospace, SFMono-Regular, Menlo, monospace' font-size="12.5">32 B</text>
+  <text x="748" y="284" text-anchor="end" fill="#e6edf3" font-family='"JetBrains Mono", "Fira Code", ui-monospace, SFMono-Regular, Menlo, monospace' font-size="12.5" font-weight="400">324,6 KB</text>
+  <text x="808" y="284" text-anchor="end" fill="#e6edf3" font-family='"JetBrains Mono", "Fira Code", ui-monospace, SFMono-Regular, Menlo, monospace' font-size="12.5" font-weight="400">1,9%</text><line x1="366" y1="295" x2="820" y2="295" stroke="#21262d" stroke-width="1"/>
+  <text x="376" y="318" fill="#e6edf3" font-family='"JetBrains Mono", "Fira Code", ui-monospace, SFMono-Regular, Menlo, monospace' font-size="12.5">4</text>
+  <text x="404" y="318" fill="#e6edf3" font-family='"JetBrains Mono", "Fira Code", ui-monospace, SFMono-Regular, Menlo, monospace' font-size="12.5" font-weight="400">jdk.jfr.internal.StringPool</text>
+  <text x="664" y="318" text-anchor="end" fill="#c9d1d9" font-family='"JetBrains Mono", "Fira Code", ui-monospace, SFMono-Regular, Menlo, monospace' font-size="12.5">80 B</text>
+  <text x="748" y="318" text-anchor="end" fill="#e6edf3" font-family='"JetBrains Mono", "Fira Code", ui-monospace, SFMono-Regular, Menlo, monospace' font-size="12.5" font-weight="400">260,5 KB</text>
+  <text x="808" y="318" text-anchor="end" fill="#e6edf3" font-family='"JetBrains Mono", "Fira Code", ui-monospace, SFMono-Regular, Menlo, monospace' font-size="12.5" font-weight="400">1,5%</text><line x1="366" y1="329" x2="820" y2="329" stroke="#21262d" stroke-width="1"/>
+
+  <line x1="44" y1="360" x2="836" y2="360" stroke="#21262d" stroke-width="1"/>
+  <text x="44" y="382" fill="#8b949e" font-family='-apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, sans-serif' font-size="12">Ferramenta: jvm-heap-dump-mcp (Eclipse MAT headless)</text>
+  <text x="836" y="382" text-anchor="end" fill="#8b949e" font-family='-apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, sans-serif' font-size="12">O agente seguiu para o segundo passo e achou a causa raiz</text>
+</svg>

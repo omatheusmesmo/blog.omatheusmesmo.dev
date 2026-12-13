@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 414" width="880" height="414">
+  <rect width="880" height="414" rx="12" fill="#0d1117"/>
+  <rect x="16" y="16" width="848" height="382" rx="12" fill="#161b22" stroke="#30363d" stroke-width="1.5"/>
+  <text x="44" y="50" fill="#58a6ff" font-family='-apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, sans-serif' font-size="11.5" font-weight="700" letter-spacing="1">JMH MICROBENCHMARK (JAVA 25)</text>
+  <text x="44" y="78" fill="#f0f6fc" font-family='-apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, sans-serif' font-size="21" font-weight="700">SignatureVerifierBenchmark: quando reusar MessageDigest faz diferença</text>
+  <text x="44" y="102" fill="#8b949e" font-family='-apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, sans-serif' font-size="13.5">Throughput em ops/s (maior é melhor). Fork=1, Warmup=2x1s, Measurement=3x1s.</text>
+
+  <rect x="44" y="124" width="384" height="218" rx="10" fill="#0d1117" stroke="#30363d"/>
+  <text x="64" y="152" fill="#f0f6fc" font-family='-apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, sans-serif' font-size="15.5" font-weight="700">Cenário leve: rounds = 1000</text>
+  <text x="64" y="172" fill="#8b949e" font-family='-apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, sans-serif' font-size="12.5">Custo de lookup do provider aparece no resultado</text>
+  <text x="64" y="202" fill="#c9d1d9" font-family='"JetBrains Mono", "Fira Code", ui-monospace, SFMono-Regular, Menlo, monospace' font-size="13">perCallDigest</text>
+  <text x="408" y="202" text-anchor="end" fill="#e6edf3" font-family='"JetBrains Mono", "Fira Code", ui-monospace, SFMono-Regular, Menlo, monospace' font-size="13">10.684,5 ops/s</text>
+  <rect x="64" y="210" width="344" height="24" rx="5" fill="#161b22"/>
+  <rect x="64" y="210" width="219" height="24" rx="5" fill="#64748b"/>
+  <text x="64" y="256" fill="#c9d1d9" font-family='"JetBrains Mono", "Fira Code", ui-monospace, SFMono-Regular, Menlo, monospace' font-size="13">reusedDigest</text>
+  <text x="408" y="256" text-anchor="end" fill="#3fb950" font-family='"JetBrains Mono", "Fira Code", ui-monospace, SFMono-Regular, Menlo, monospace' font-size="13" font-weight="700">16.772,7 ops/s</text>
+  <rect x="64" y="264" width="344" height="24" rx="5" fill="#161b22"/>
+  <rect x="64" y="264" width="344" height="24" rx="5" fill="#238636"/>
+  <rect x="64" y="302" width="344" height="26" rx="13" fill="#132a1c"/>
+  <text x="236" y="319" text-anchor="middle" fill="#3fb950" font-family='-apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, sans-serif' font-size="12" font-weight="600">+57,0% mais rápido reutilizando a instância</text>
+
+  <rect x="452" y="124" width="384" height="218" rx="10" fill="#0d1117" stroke="#30363d"/>
+  <text x="472" y="152" fill="#f0f6fc" font-family='-apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, sans-serif' font-size="15.5" font-weight="700">Cenário pesado: rounds = 40000</text>
+  <text x="472" y="172" fill="#8b949e" font-family='-apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, sans-serif' font-size="12.5">Loop de SHA-256 domina 99%+ do tempo de CPU</text>
+  <text x="472" y="202" fill="#c9d1d9" font-family='"JetBrains Mono", "Fira Code", ui-monospace, SFMono-Regular, Menlo, monospace' font-size="13">perCallDigest</text>
+  <text x="816" y="202" text-anchor="end" fill="#e6edf3" font-family='"JetBrains Mono", "Fira Code", ui-monospace, SFMono-Regular, Menlo, monospace' font-size="13">420,4 ops/s</text>
+  <rect x="472" y="210" width="344" height="24" rx="5" fill="#161b22"/>
+  <rect x="472" y="210" width="342" height="24" rx="5" fill="#64748b"/>
+  <text x="472" y="256" fill="#c9d1d9" font-family='"JetBrains Mono", "Fira Code", ui-monospace, SFMono-Regular, Menlo, monospace' font-size="13">reusedDigest</text>
+  <text x="816" y="256" text-anchor="end" fill="#58a6ff" font-family='"JetBrains Mono", "Fira Code", ui-monospace, SFMono-Regular, Menlo, monospace' font-size="13" font-weight="700">422,1 ops/s</text>
+  <rect x="472" y="264" width="344" height="24" rx="5" fill="#161b22"/>
+  <rect x="472" y="264" width="344" height="24" rx="5" fill="#1f6feb"/>
+  <rect x="472" y="302" width="344" height="26" rx="13" fill="#13233a"/>
+  <text x="644" y="319" text-anchor="middle" fill="#58a6ff" font-family='-apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, sans-serif' font-size="11.5" font-weight="600">Diferença de 0,4%: micro-otimização irrelevante aqui</text>
+
+  <line x1="44" y1="360" x2="836" y2="360" stroke="#21262d" stroke-width="1"/>
+  <text x="44" y="382" fill="#8b949e" font-family='-apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, sans-serif' font-size="12">Fonte: make jmh (SignatureVerifierBenchmark)</text>
+  <text x="836" y="382" text-anchor="end" fill="#8b949e" font-family='-apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, sans-serif' font-size="12">O JMH evita investir no ajuste errado antes de medir</text>
+</svg>

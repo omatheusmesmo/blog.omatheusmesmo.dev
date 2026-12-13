@@ -1,0 +1,17 @@
+{{- $src := .Get "src" -}}
+{{- $title := .Get "title" | default "Flamegraph" -}}
+{{- $height := .Get "height" | default "520" -}}
+{{- $caption := .Get "caption" -}}
+{{- $defaultOpen := cond (eq .Page.Lang "en") "Open fullscreen ↗" "Abrir em tela cheia ↗" -}}
+{{- $openLabel := .Get "openLabel" | default $defaultOpen -}}
+
+<figure class="flamegraph-embed" style="margin:1.5rem 0;border:1px solid var(--border);border-radius:8px;overflow:hidden;background:var(--entry);">
+  <div style="display:flex;justify-content:space-between;align-items:center;gap:0.75rem;padding:0.55rem 0.9rem;border-bottom:1px solid var(--border);font-size:0.85rem;">
+    <strong style="color:var(--primary);font-weight:600;">{{ $title }}</strong>
+    <a href="{{ $src | relURL }}" target="_blank" rel="noopener" style="color:var(--secondary);text-decoration:none;white-space:nowrap;">{{ $openLabel }}</a>
+  </div>
+  <iframe src="{{ $src | relURL }}" title="{{ $title }}" loading="lazy" style="width:100%;height:{{ $height }}px;border:0;display:block;background:#fff;"></iframe>
+  {{- with $caption }}
+  <figcaption style="padding:0.55rem 0.9rem;border-top:1px solid var(--border);font-size:0.82rem;color:var(--secondary);">{{ . }}</figcaption>
+  {{- end }}
+</figure>

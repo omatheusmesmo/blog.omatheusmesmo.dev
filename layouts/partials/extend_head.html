@@ -40,8 +40,10 @@
 
 <meta name="apple-mobile-web-app-title" content="{{ site.Title }}">
 <meta name="application-name" content="{{ site.Title }}">
-<meta name="msapplication-TileColor" content="#2e2e33">
-<meta name="theme-color" content="#2e2e33">
+<meta name="msapplication-TileColor" content="#1d1922">
+<meta name="theme-color" content="#f4eee6" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#1d1922" media="(prefers-color-scheme: dark)">
+<link rel="preload" href="/fonts/recursive-latin.woff2" as="font" type="font/woff2" crossorigin>
 
 
 
@@ -55,7 +57,10 @@
 
   const render = async () => {
     const dark = document.documentElement.dataset.theme === "dark";
-    mermaid.initialize({ startOnLoad: false, theme: dark ? "dark" : "default", flowchart: { wrappingWidth: 360 } });
+    const themeVariables = dark
+      ? { background: "#1d1922", primaryColor: "#26212c", primaryTextColor: "#ece4f2", primaryBorderColor: "#ecc58a", lineColor: "#a79db4", secondaryColor: "#26212c", tertiaryColor: "#1d1922", fontFamily: "Recursive, sans-serif" }
+      : { background: "#f4eee6", primaryColor: "#fbf8f3", primaryTextColor: "#1d1922", primaryBorderColor: "#8a5a12", lineColor: "#5e5468", secondaryColor: "#e9e0d3", tertiaryColor: "#f4eee6", fontFamily: "Recursive, sans-serif" };
+    mermaid.initialize({ startOnLoad: false, theme: "base", themeVariables, flowchart: { wrappingWidth: 360 } });
     diagrams.forEach((el) => {
       el.removeAttribute("data-processed");
       el.textContent = el.dataset.source;

@@ -31,16 +31,16 @@ defaultContentLanguage = 'pt'
 
   # Social Meta Tags (Open Graph / Twitter Cards)
   [params.social]
-    Twitter = "omatheusmesmo"
+    Twitter = "omatheusmesmo_"
     LinkedIn = "omatheusmesmo"
     Github = "omatheusmesmo"
 
   [params.assets]
     disableFingerprinting = false
-    favicon = "/images/duke.svg"
-    favicon16x16 = "/images/duke.svg"
-    favicon32x32 = "/images/duke.svg"
-    apple_touch_icon = "/images/duke.svg"
+    favicon = "/images/m-mark.svg"
+    favicon16x16 = "/images/m-mark.svg"
+    favicon32x32 = "/images/m-mark.svg"
+    apple_touch_icon = "/images/apple-touch-icon.png"
 
   # Disqus comments
   [params.comments]
@@ -102,6 +102,8 @@ defaultContentLanguage = 'pt'
         weight = 20
 
 [markup]
+  [markup.highlight]
+    noClasses = false
   [markup.goldmark]
     [markup.goldmark.renderer]
       unsafe = false

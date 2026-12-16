@@ -1,0 +1,3 @@
+<div class="codebox" data-lang="{{ .Type }}">
+{{- transform.Highlight (strings.TrimSuffix "\n" .Inner) .Type .Options -}}
+</div>

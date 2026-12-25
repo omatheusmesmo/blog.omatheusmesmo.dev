@@ -53,6 +53,7 @@ defaultContentLanguage = 'pt'
     weight = 1
     title = "Matheus Oliveira"
     [languages.pt.params]
+      images = ["/images/share-pt.png"]
       description = "Um blog dedicado a compartilhar conhecimentos e experiências em desenvolvimento de software, com foco em Java, seu ecossistema, Angular e Cloud."
       [languages.pt.params.homeInfoParams]
         Title = "Bem-vindo ao meu blog! 👋"
@@ -80,6 +81,7 @@ defaultContentLanguage = 'pt'
     weight = 2
     title = "Matheus Oliveira"
     [languages.en.params]
+      images = ["/images/share-en.png"]
       description = "A blog dedicated to sharing knowledge and experiences in software development, focusing on Java, its ecosystem, Angular, and Cloud."
       [languages.en.params.homeInfoParams]
         Title = "Welcome to my blog! 👋"

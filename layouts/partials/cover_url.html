@@ -1,0 +1,10 @@
+{{- /* Address of the cover picture. A bundle publishes a shared file once, under the default language, so the address comes from the file and not from the page. */ -}}
+{{- $url := "" -}}
+{{- with .Params.cover.image -}}
+  {{- with $.Resources.Get . -}}
+    {{- $url = .Permalink -}}
+  {{- else -}}
+    {{- $url = cond (eq $.Params.cover.relative true) (path.Join $.RelPermalink .) . | absURL -}}
+  {{- end -}}
+{{- end -}}
+{{- return $url -}}

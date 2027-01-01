@@ -70,7 +70,7 @@ int quantity = table.quantityOf(product);
 table.setQuantity(product, quantity - 1);
 ```
 
-Com 50 vendas em sequência, o estoque vai de 200 para 150 e o teste fica verde. Com 50 vendas ao mesmo tempo, foi de 200 para 197. Em cinco rodadas, **só 2 ou 3 das 50 vendas foram contadas**. Quase todo mundo leu o mesmo número e gravou a mesma resposta.
+Com 50 vendas em sequência, o estoque vai de 200 para 150 e o teste fica verde. Com 50 vendas ao mesmo tempo, foi de 200 para 197. Em dez rodadas, **só 2 ou 3 das 50 vendas foram contadas**. Quase todo mundo leu o mesmo número e gravou a mesma resposta.
 
 O DynamoDB aplica as atualizações de um item uma por vez, então a subtração tem que acontecer lá:
 
@@ -117,6 +117,8 @@ O `LATEST` é o perigoso: nada falha e nada aparece no log. Guarde o último nú
 | Nenhuma | 30,1% | 21 a 68 ms |
 | Padrão atual do SDK (3 tentativas) | 2,4% | 1,0 a 1,6 s |
 | Padrão antigo do SDK (4 tentativas) | 1,3% | 1,0 a 1,3 s |
+
+No dia seguinte repeti as cinco rodadas: 29%, 3,2% e 0,4% das chamadas falharam, com tempos parecidos. Os números mudam de uma rodada para outra, a direção não.
 
 As retentativas fizeram o trabalho delas: 30% viraram 2,4%. O preço está na outra coluna. Um painel que só tem a taxa de erros mostra um soluço, enquanto uma em cada vinte chamadas leva cerca de um segundo ou mais. Se uma requisição faz várias dessas chamadas em sequência, o usuário sente muito antes do alarme. Então meça também o tempo e conte as tentativas.
 

@@ -70,7 +70,7 @@ int quantity = table.quantityOf(product);
 table.setQuantity(product, quantity - 1);
 ```
 
-With 50 sales in sequence, the stock goes from 200 to 150 and the test is green. With 50 sales at the same time, it went from 200 to 197. In five runs, **only 2 or 3 of the 50 sales were counted**. Almost everybody read the same number and wrote the same answer.
+With 50 sales in sequence, the stock goes from 200 to 150 and the test is green. With 50 sales at the same time, it went from 200 to 197. In ten runs, **only 2 or 3 of the 50 sales were counted**. Almost everybody read the same number and wrote the same answer.
 
 DynamoDB applies the updates of one item one at a time, so the subtraction belongs there:
 
@@ -117,6 +117,8 @@ Last experiment: 30% of the calls to the stream are refused with `ProvisionedThr
 | None | 30.1% | 21 to 68 ms |
 | Default of the SDK today (3 attempts) | 2.4% | 1.0 to 1.6 s |
 | Old default of the SDK (4 attempts) | 1.3% | 1.0 to 1.3 s |
+
+The next day I repeated the five runs: 29%, 3.2% and 0.4% of the calls failed, with about the same times. The numbers move from run to run, the direction does not.
 
 Retries did their job: 30% became 2.4%. The price is in the other column. A dashboard with only the error rate shows a small bump, while one call in twenty takes about a second or more. If a request makes several of those calls in a row, the user feels it long before the alarm does. So measure the time too, and count the attempts.
 
